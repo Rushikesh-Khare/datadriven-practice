@@ -9,7 +9,7 @@ Scored work from [DataDriven](https://datadriven.io/u/giant_kite_9846), committe
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [Customer Full Name Concat](./practice/spark/customer-full-name-concat) | Spark | Medium | 2026-10-22 |
-| [Tokens With Non-Read Scope Prefix](./practice/sql/tokens-with-non-read-scope-prefix) | SQL | Easy | 2026-08-17 |
+| [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-08-17 |
 | [Service Roll Call](./practice/sql/service-roll-call) | SQL | Easy | 2026-06-30 |
 
 <!-- datadriven:index:end -->
